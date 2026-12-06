@@ -1,0 +1,5 @@
+#include "Generated.xcconfig"
+
+// Optional, never committed: your own Apple signing team.
+// Copy Signing.xcconfig.example to Signing.xcconfig and set your team ID.
+#include? "Signing.xcconfig"

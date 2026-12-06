@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MOTION gallery background, shown behind the first Flutter frame. -->
+    <color name="motion_canvas">#0A0A0B</color>
+    <!-- Adaptive launcher icon background. -->
+    <color name="motion_ink">#17130F</color>
+</resources>

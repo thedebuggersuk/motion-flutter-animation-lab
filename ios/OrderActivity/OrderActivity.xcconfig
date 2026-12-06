@@ -1,0 +1,4 @@
+// Build settings for the Live Activity extension.
+// Optional, never committed: your own Apple signing team, shared with Runner.
+// Copy ../Flutter/Signing.xcconfig.example to ../Flutter/Signing.xcconfig.
+#include? "../Flutter/Signing.xcconfig"

@@ -1,0 +1,102 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# ---- MOTION repository policy ----
+# Reference footage and any screen recordings must never be committed.
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+*.gif
+
+# Local tooling and assistant configuration stay private.
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursor/
+.cursorrules
+*.local.json
+
+# Private QA, recording and marketing material lives outside the repo;
+# these guard against accidental copies.
+qa/
+private/
+recordings/
+
+# Signing material and local Apple signing team
+# (see ios/Flutter/Signing.xcconfig.example)
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+**/android/key.properties
+ios/Flutter/Signing.xcconfig
+
+# Internal documentation: kept outside the public repository
+/docs/
+/internal/
+/website_article/
+/marketing/
+QC_REPORT*.md
+RECORDING_GUIDE*.md
+RELEASE_NOTES*.md
+*.internal.md
+*.seo.md
+*.draft.md
+
+# More assistant instructions and exports
+CLAUDE.local.md
+.aider*
+/exports/
+
+# Personal editor settings
+.vscode/

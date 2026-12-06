@@ -1,0 +1,5 @@
+// Copy this file to ios/Flutter/Signing.xcconfig (gitignored) and set your
+// own Apple Developer team ID to build MOTION for a physical iPhone. It is
+// used by both the Runner app and the OrderActivity Live Activity extension.
+// Find it at https://developer.apple.com/account under Membership details.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
